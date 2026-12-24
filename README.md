@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hello world, I'm PretzelHorton 🔥
 
-<!--
-**PretzelHorton/PretzelHorton** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Machine learning engineer · speaks Japanese
 
-Here are some ideas to get you started:
+### Tech I use
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python, Go & Rust
+- Lua
+- Elixir
+- JavaScript & React
+- Scala
+- Python & SQL
+- TypeScript
+
+### These days
+
+- 🧪 Exploring web performance
+- 📍 Around Miami, FL, USA
+- 🔨 Building a game prototype
+
+### Interests
+
+- developer tooling
+- Python
+
+### A few things about me
+
+- 🎯 Interested in developer tooling and Python
+- 🔭 Currently building a small CLI tool
+- 🌱 Learning Slovak and English
+- ⚡ Loves sci-fi movies
+
+### Off the clock
+
+- ⚡ I debug better after coffee.
